@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify Style Text-to-Speech</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <div class="tts-box">
+      <h1>🎵 Text to Speech</h1>
+
+      <textarea id="text-input" rows="10" placeholder="Type your text here..."></textarea>
+
+      <div class="controls">
+        <div class="dropdown-wrapper">
+          <select id="voice-select">
+            <option disabled selected>Select Voice ▼</option>
+          </select>
+        </div>
+
+        <div class="range-group">
+          <label for="rate">Speed:</label>
+          <input type="range" id="rate" min="0.5" max="2" value="1" step="0.1">
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button onclick="speakText()" id="speakBtn">Start</button>
+        <button onclick="stopText()" id="stopBtn">Stop</button>
+      </div>
+
+      <div id="status">Status: Idle</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
